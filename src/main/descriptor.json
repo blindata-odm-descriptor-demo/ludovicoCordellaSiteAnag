@@ -1,0 +1,19 @@
+{
+  "dataProductDescriptor" : "1.0.0",
+  "info" : {
+    "fullyQualifiedName" : "urn:dpds:crifPlayground:dataproducts:ludovicoCordellaSiteAnag:1",
+    "domain" : "ludovicocordellaRetail",
+    "name" : "ludovicoCordellaSiteAnag",
+    "displayName" : "Ludovico Cordella Site Anag",
+    "description" : "Data Product that manages Site master data",
+    "version" : "1.0.0",
+    "owner" : {
+      "id" : "l.cordella@crif.com",
+      "name" : "Ludovico Cordella"
+    }
+  },
+  "interfaceComponents" : {
+    "inputPorts" : [ ],
+    "outputPorts" : [ ]
+  }
+}
